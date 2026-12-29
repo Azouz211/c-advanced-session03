@@ -136,6 +136,11 @@
 
             HashSet < string > Email= new HashSet<string>(StringComparer.OrdinalIgnoreCase)
             {
+               "ahmed@test.com",
+               "AHMED@test.com",
+               "sara@test.com",
+               "Sara@Test.Com"
+
 
             };
 

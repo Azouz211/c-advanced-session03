@@ -17,11 +17,15 @@
             //Console.WriteLine(Grades.First());
             //Console.WriteLine(Grades.Last());
             //3.
-            Grades.Sort();
-            foreach (int grade in Grades)
-            {
-                Console.WriteLine(grade);
-            }
+            //Grades.Sort();
+            //foreach (int grade in Grades)
+            //{
+            //    Console.WriteLine(grade);
+            //}
+
+            //4.
+            int result = Grades.Find(n => n> 90);
+            Console.WriteLine(result);
 
             #endregion
         }

@@ -34,12 +34,16 @@
             //    Console.WriteLine(grade);
 
             //6.
-            Grades.RemoveAll(n => n < 75);
+            //Grades.RemoveAll(n => n < 75);
 
-            foreach (int grade in Grades)
-                {
-                    Console.WriteLine(grade);
-                }
+            //foreach (int grade in Grades)
+            //    {
+            //        Console.WriteLine(grade);
+            //    }
+
+            //7.
+            bool hundresExist = Grades.Contains(100);
+            Console.WriteLine(hundresExist);
 
             #endregion
         }

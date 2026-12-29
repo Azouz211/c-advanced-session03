@@ -7,7 +7,7 @@
             #region Task 1 
 
             //1.
-            List<int> Grades = new List<int> { 85, 92, 78, 95, 88, 70, 100, 65 };
+            //List<int> Grades = new List<int> { 85, 92, 78, 95, 88, 70, 100, 65 };
             //2.
             //foreach (int grade in Grades)
             //{
@@ -61,14 +61,14 @@
 
             #region Task 2 
 
-            SortedDictionary<int, string> Players= new()
-            {
-                [500] = "Ahmed",
-                [200] = "Sara" ,
-                [800] = "Ali",
-                [350] = "Mona"
+            //SortedDictionary<int, string> Players= new()
+            //{
+            //    [500] = "Ahmed",
+            //    [200] = "Sara" ,
+            //    [800] = "Ali",
+            //    [350] = "Mona"
 
-            };
+            //};
 
             //foreach(var player in Players)
             //    Console.WriteLine(player);
@@ -84,17 +84,25 @@
             //else
             //                Console.WriteLine("Not Found!");
 
-            Players.Remove(200);
-            foreach (var player in Players)
-                Console.WriteLine(player);  // Sara Removed 
-
-
-
-
-
+            //Players.Remove(200);
+            //foreach (var player in Players)
+            //    Console.WriteLine(player);  // Sara Removed 
 
             #endregion
 
+            #region Task 3 
+
+            Dictionary<int, string> PhoneBook = new()
+            {
+                [123] = "Ahmed",
+                [456] = "Ali",
+                [798] = "Noha",
+                [6655] = "Khaled"
+
+            };
+
+
+            #endregion
 
         }
     }

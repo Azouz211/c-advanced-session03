@@ -61,7 +61,7 @@
 
             #region Task 2 
 
-            Dictionary<int, string> Players= new()
+            SortedDictionary<int, string> Players= new()
             {
                 [500] = "Ahmed",
                 [200] = "Sara" ,
@@ -69,6 +69,9 @@
                 [350] = "Mona"
 
             };
+            
+            foreach(var player in Players)
+                Console.WriteLine(player);
 
 
 

@@ -28,10 +28,19 @@
             //Console.WriteLine(result);
 
             //5. 
-            List<int> below75 = Grades.FindAll(n => n < 75);
-            
-            foreach(int grade in below75)
-                Console.WriteLine(grade);
+            //List<int> below75 = Grades.FindAll(n => n < 75);
+
+            //foreach(int grade in below75)
+            //    Console.WriteLine(grade);
+
+            //6.
+            Grades.RemoveAll(n => n < 75);
+
+            foreach (int grade in Grades)
+                {
+                    Console.WriteLine(grade);
+                }
+
             #endregion
         }
     }

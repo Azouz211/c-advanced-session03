@@ -8,7 +8,15 @@
 
             //1.
             List<int> Grades = new List<int> { 85, 92, 78, 95, 88, 70, 100, 65 };
-            
+            //2.
+            foreach (int grade in Grades)
+            {
+                Console.WriteLine(grade);
+            }
+            Console.WriteLine(Grades.Count);
+            Console.WriteLine(Grades.First());
+            Console.WriteLine(Grades.Last());
+
             #endregion
         }
     }

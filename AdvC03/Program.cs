@@ -79,10 +79,15 @@
             //if(Players.TryGetValue(500 , out string? name))
             //    Console.WriteLine(name);
 
-            if (Players.TryGetValue(999, out string? name))
-                Console.WriteLine(name);
-            else
-                            Console.WriteLine("Not Found!");
+            //if (Players.TryGetValue(999, out string? name))
+            //    Console.WriteLine(name);
+            //else
+            //                Console.WriteLine("Not Found!");
+
+            Players.Remove(200);
+            foreach (var player in Players)
+                Console.WriteLine(player);  // Sara Removed 
+
 
 
 

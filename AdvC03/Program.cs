@@ -76,8 +76,15 @@
             //int FirstKey = Players.Keys.First();     // 200
             //string FirstValue = Players.Values.First(); // "Sara"
 
-            if(Players.TryGetValue(500 , out string? name))
+            //if(Players.TryGetValue(500 , out string? name))
+            //    Console.WriteLine(name);
+
+            if (Players.TryGetValue(999, out string? name))
                 Console.WriteLine(name);
+            else
+                            Console.WriteLine("Not Found!");
+
+
 
 
 

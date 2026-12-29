@@ -69,10 +69,12 @@
                 [350] = "Mona"
 
             };
-            
-            foreach(var player in Players)
-                Console.WriteLine(player);
 
+            //foreach(var player in Players)
+            //    Console.WriteLine(player);
+
+            int FirstKey = Players.Keys.First();     // 200
+            string FirstValue = Players.Values.First(); // "Sara"
 
 
 

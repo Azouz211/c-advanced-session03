@@ -92,16 +92,16 @@
 
             #region Task 3 
 
-            Dictionary<int, string> PhoneBook = new()
-            {
-                [123] = "Ahmed",
-                [456] = "Ali",
-                [798] = "Noha",
-                [6655] = "Khaled"
+            //Dictionary<int, string> PhoneBook = new()
+            //{
+            //    [123] = "Ahmed",
+            //    [456] = "Ali",
+            //    [798] = "Noha",
+            //    [6655] = "Khaled"
 
-            };
+            //};
 
-            PhoneBook[6655] = "Nader";
+            //PhoneBook[6655] = "Nader";
             //foreach (var contact in PhoneBook)
             //Console.WriteLine(contact);         // 6655 is Now Updated to "Nader"
 
@@ -123,8 +123,8 @@
             //Console.WriteLine(result); // Output: Not Found
 
 
-            Console.WriteLine(string.Join(" - ", PhoneBook.Keys));
-            Console.WriteLine(string.Join(" - ", PhoneBook.Values));
+            //Console.WriteLine(string.Join(" - ", PhoneBook.Keys));
+            //Console.WriteLine(string.Join(" - ", PhoneBook.Values));
 
 
 
@@ -132,6 +132,16 @@
 
             #endregion
 
+            #region Task 4 
+
+            HashSet < string > Email= new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+            {
+
+            };
+
+
+            #endregion
+
         }
-    }
+        }
 }

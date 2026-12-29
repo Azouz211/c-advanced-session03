@@ -73,8 +73,11 @@
             //foreach(var player in Players)
             //    Console.WriteLine(player);
 
-            int FirstKey = Players.Keys.First();     // 200
-            string FirstValue = Players.Values.First(); // "Sara"
+            //int FirstKey = Players.Keys.First();     // 200
+            //string FirstValue = Players.Values.First(); // "Sara"
+
+            if(Players.TryGetValue(500 , out string? name))
+                Console.WriteLine(name);
 
 
 

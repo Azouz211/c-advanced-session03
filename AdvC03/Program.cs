@@ -47,17 +47,35 @@
 
             //8.
 
-            List<string> StringGrade = new List<string>(Grades.Count);
+            //List<string> StringGrade = new List<string>(Grades.Count);
 
-            foreach (var grade in Grades)
-            {
-                StringGrade.Add($"Grade: {grade}");
-            }
-            foreach(var grade in StringGrade)
-                Console.WriteLine(grade);
+            //foreach (var grade in Grades)
+            //{
+            //    StringGrade.Add($"Grade: {grade}");
+            //}
+            //foreach(var grade in StringGrade)
+            //    Console.WriteLine(grade);
 
 
             #endregion
+
+            #region Task 2 
+
+            Dictionary<int, string> Players= new()
+            {
+                [500] = "Ahmed",
+                [200] = "Sara" ,
+                [800] = "Ali",
+                [350] = "Mona"
+
+            };
+
+
+
+
+            #endregion
+
+
         }
     }
 }

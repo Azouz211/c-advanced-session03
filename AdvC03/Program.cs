@@ -181,28 +181,55 @@
 
             #region Task 5 
 
-            Queue<string> PrintQ = new Queue<string>();
-            PrintQ.Enqueue("Report.pdf");
-            PrintQ.Enqueue("Invoice.pdf");
-            PrintQ.Enqueue("Letter.docx");
-            PrintQ.Enqueue("Resume.pdf");   
-            PrintQ.Enqueue("Photo.jpg");
+            //Queue<string> PrintQ = new Queue<string>();
+            //PrintQ.Enqueue("Report.pdf");
+            //PrintQ.Enqueue("Invoice.pdf");
+            //PrintQ.Enqueue("Letter.docx");
+            //PrintQ.Enqueue("Resume.pdf");   
+            //PrintQ.Enqueue("Photo.jpg");
 
 
-            //foreach(var item in PrintQ)
-            //    Console.WriteLine(item);
-            //Console.WriteLine(PrintQ.Count);
+            ////foreach(var item in PrintQ)
+            ////    Console.WriteLine(item);
+            ////Console.WriteLine(PrintQ.Count);
 
-            //Console.WriteLine(PrintQ.Peek());
+            ////Console.WriteLine(PrintQ.Peek());
 
-            while (PrintQ.Count > 0)
+            //while (PrintQ.Count > 0)
+            //{
+            //    var item = PrintQ.Dequeue();
+            //    Console.WriteLine($"Printing :{item}"); // 
+            //}
+
+            //Console.WriteLine(PrintQ.TryDequeue(out string? res));  // False due to Empty Queue
+
+
+            #endregion
+
+            #region Task 6 
+
+            Stack<string> Browser = new();
+            Browser.Push("google.com");
+            Browser.Push("github.com");
+            Browser.Push("stackoverflow.com");
+            Browser.Push("youtube.com");
+            Browser.Push("claude.ai");
+
+
+            // Peek to See Current Page 
+            Console.WriteLine(Browser.Peek());   // Current Page is "claude.ai"
+
+
+            // Back => pop 3 Pages 
+            for ( int i = 0; i < 3; i++)
             {
-                var item = PrintQ.Dequeue();
-                Console.WriteLine($"Printing :{item}"); // 
+                var item = Browser.Pop();
+                Console.WriteLine(item);
             }
+            Console.WriteLine(Browser.Peek()); // Curren Page is "github.com"
 
-            Console.WriteLine(PrintQ.TryDequeue(out string? res));  // False due to Empty Queue
-
+            Browser.Clear(); // Empty Stack 
+            Console.WriteLine(Browser.TryPop(out string? result));  // False Due to Empty Stack 
 
             #endregion
 

@@ -152,6 +152,28 @@
             HashSet<int> SetA = [ 1, 2, 3, 4, 5 ];
             HashSet<int> SetB = [ 4, 5, 6, 7, 8 ];
 
+            HashSet<int> union = new(SetA);
+            union.Union(SetB);
+            foreach(int i in union)
+                Console.WriteLine(i);
+
+            Console.WriteLine();
+            Console.WriteLine();
+            Console.WriteLine();
+
+            union.IntersectWith(SetB);
+            foreach(int i in union)
+                Console.WriteLine(i);
+
+            Console.WriteLine();
+            Console.WriteLine();
+            Console.WriteLine();
+
+            union.ExceptWith(SetB);
+            foreach(int i in union)
+                Console.WriteLine(i);
+
+
             #endregion
 
     }

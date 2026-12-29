@@ -42,8 +42,20 @@
             //    }
 
             //7.
-            bool hundresExist = Grades.Contains(100);
-            Console.WriteLine(hundresExist);
+            //bool hundresExist = Grades.Contains(100);
+            //Console.WriteLine(hundresExist);
+
+            //8.
+
+            List<string> StringGrade = new List<string>(Grades.Count);
+
+            foreach (var grade in Grades)
+            {
+                StringGrade.Add($"Grade: {grade}");
+            }
+            foreach(var grade in StringGrade)
+                Console.WriteLine(grade);
+
 
             #endregion
         }

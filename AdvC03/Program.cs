@@ -140,9 +140,12 @@
                "AHMED@test.com",
                "sara@test.com",
                "Sara@Test.Com"
-
-
             };
+
+            foreach(var email in Email)
+                Console.WriteLine(email); //just 2 Emails are Stored Because StringComparer.OrdinalIgnoreCase to HashSet<string>
+                                           //uniqueness checks ignore letter casing so "AHMED@test.com" is treated as a duplicate of "ahmed@test.com"
+                                           //and "Sara@Test.Com" is treated as a duplicate of "sara@test.com"
 
 
             #endregion

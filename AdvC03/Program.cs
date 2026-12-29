@@ -117,7 +117,12 @@
 
             //Console.WriteLine(PhoneBook.TryAdd(6655, "Nasser")); // not succeeded - Key Alraedy Exists
 
-            Console.WriteLine(PhoneBook.ContainsKey(70000)); // False => Doesnt Exist
+            //Console.WriteLine(PhoneBook.ContainsKey(70000)); // False => Doesnt Exist
+
+            string result = PhoneBook.TryGetValue(999, out string? name) ? name : "Not Found";
+            Console.WriteLine(result); // Output: Not Found
+
+
 
 
 

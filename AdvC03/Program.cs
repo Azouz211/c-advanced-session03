@@ -134,13 +134,13 @@
 
             #region Task 4 
 
-            HashSet < string > Email= new HashSet<string>(StringComparer.OrdinalIgnoreCase)
-            {
-               "ahmed@test.com",
-               "AHMED@test.com",
-               "sara@test.com",
-               "Sara@Test.Com"
-            };
+            //HashSet < string > Email= new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+            //{
+            //   "ahmed@test.com",
+            //   "AHMED@test.com",
+            //   "sara@test.com",
+            //   "Sara@Test.Com"
+            //};
 
             //foreach(var email in Email)
             //    Console.WriteLine(email); //just 2 Emails are Stored Because StringComparer.OrdinalIgnoreCase to HashSet<string>
@@ -149,36 +149,48 @@
 
 
 
-            HashSet<int> SetA = [ 1, 2, 3, 4, 5 ];
-            HashSet<int> SetB = [ 4, 5, 6, 7, 8 ];
+            //HashSet<int> SetA = [ 1, 2, 3, 4, 5 ];
+            //HashSet<int> SetB = [ 4, 5, 6, 7, 8 ];
 
-            //HashSet<int> union = new(SetA);
-            //union.Union(SetB);
-            //foreach(int i in union)
-            //    Console.WriteLine(i);
+            ////HashSet<int> union = new(SetA);
+            ////union.Union(SetB);
+            ////foreach(int i in union)
+            ////    Console.WriteLine(i);
 
-            //Console.WriteLine();
-            //Console.WriteLine();
-            //Console.WriteLine();
+            ////Console.WriteLine();
+            ////Console.WriteLine();
+            ////Console.WriteLine();
 
-            //union.IntersectWith(SetB);
-            //foreach(int i in union)
-            //    Console.WriteLine(i);
+            ////union.IntersectWith(SetB);
+            ////foreach(int i in union)
+            ////    Console.WriteLine(i);
 
-            //Console.WriteLine();
-            //Console.WriteLine();
-            //Console.WriteLine();
+            ////Console.WriteLine();
+            ////Console.WriteLine();
+            ////Console.WriteLine();
 
-            //union.ExceptWith(SetB);
-            //foreach(int i in union)
-            //    Console.WriteLine(i);
+            ////union.ExceptWith(SetB);
+            ////foreach(int i in union)
+            ////    Console.WriteLine(i);
 
 
 
-            bool isSubset = SetA.IsSubsetOf([1, 2]); // false — SetA is NOT a subset of {1, 2}
-            Console.WriteLine(isSubset);
+            //bool isSubset = SetA.IsSubsetOf([1, 2]); // false — SetA is NOT a subset of {1, 2}
+            //Console.WriteLine(isSubset);
+            #endregion
+
+            #region Task 5 
+
+            Queue<string> PrintQ = new Queue<string>();
+            PrintQ.Enqueue("Report.pdf");
+            PrintQ.Enqueue("Invoice.pdf");
+            PrintQ.Enqueue("Letter.docx");
+            PrintQ.Enqueue("Resume.pdf");   
+            PrintQ.Enqueue("Photo.jpg");   
+
+
             #endregion
 
         }
-        }
+    }
 }

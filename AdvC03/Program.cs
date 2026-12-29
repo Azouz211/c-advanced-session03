@@ -119,8 +119,12 @@
 
             //Console.WriteLine(PhoneBook.ContainsKey(70000)); // False => Doesnt Exist
 
-            string result = PhoneBook.TryGetValue(999, out string? name) ? name : "Not Found";
-            Console.WriteLine(result); // Output: Not Found
+            //string result = PhoneBook.TryGetValue(999, out string? name) ? name : "Not Found";
+            //Console.WriteLine(result); // Output: Not Found
+
+
+            Console.WriteLine(string.Join(" - ", PhoneBook.Keys));
+            Console.WriteLine(string.Join(" - ", PhoneBook.Values));
 
 
 

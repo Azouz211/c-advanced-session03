@@ -101,6 +101,11 @@
 
             };
 
+            PhoneBook[6655] = "Nader";
+                foreach (var contact in PhoneBook)
+                Console.WriteLine(contact);         // 6655 is Now Updated to "Nader"
+
+
 
             #endregion
 

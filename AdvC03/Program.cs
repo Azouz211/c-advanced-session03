@@ -186,14 +186,22 @@
             PrintQ.Enqueue("Invoice.pdf");
             PrintQ.Enqueue("Letter.docx");
             PrintQ.Enqueue("Resume.pdf");   
-            PrintQ.Enqueue("Photo.jpg");   
+            PrintQ.Enqueue("Photo.jpg");
 
 
             //foreach(var item in PrintQ)
             //    Console.WriteLine(item);
             //Console.WriteLine(PrintQ.Count);
 
-            Console.WriteLine(PrintQ.Peek());
+            //Console.WriteLine(PrintQ.Peek());
+
+            while (PrintQ.Count > 0)
+            {
+                var item = PrintQ.Dequeue();
+                Console.WriteLine($"Printing :{item}"); // 
+            }
+
+            Console.WriteLine(PrintQ.TryDequeue(out string? res));  // False due to Empty Queue
 
 
             #endregion

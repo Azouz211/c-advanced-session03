@@ -24,9 +24,14 @@
             //}
 
             //4.
-            int result = Grades.Find(n => n> 90);
-            Console.WriteLine(result);
+            //int result = Grades.Find(n => n> 90);
+            //Console.WriteLine(result);
 
+            //5. 
+            List<int> below75 = Grades.FindAll(n => n < 75);
+            
+            foreach(int grade in below75)
+                Console.WriteLine(grade);
             #endregion
         }
     }

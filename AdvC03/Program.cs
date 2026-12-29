@@ -115,7 +115,9 @@
             //}
 
 
-            Console.WriteLine(PhoneBook.TryAdd(6655, "Nasser")); // not succeeded - Key Alraedy Exists
+            //Console.WriteLine(PhoneBook.TryAdd(6655, "Nasser")); // not succeeded - Key Alraedy Exists
+
+            Console.WriteLine(PhoneBook.ContainsKey(70000)); // False => Doesnt Exist
 
 
 

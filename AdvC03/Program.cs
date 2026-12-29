@@ -102,8 +102,17 @@
             };
 
             PhoneBook[6655] = "Nader";
-                foreach (var contact in PhoneBook)
-                Console.WriteLine(contact);         // 6655 is Now Updated to "Nader"
+            //foreach (var contact in PhoneBook)
+            //Console.WriteLine(contact);         // 6655 is Now Updated to "Nader"
+
+            try
+            {
+                PhoneBook.Add(123, "Duplicate Ahmed");
+            }
+            catch (ArgumentException ex)
+            {
+                Console.WriteLine($"Error adding duplicate key: {ex.Message}");
+            }
 
 
 

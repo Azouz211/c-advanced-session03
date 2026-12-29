@@ -189,9 +189,11 @@
             PrintQ.Enqueue("Photo.jpg");   
 
 
-            foreach(var item in PrintQ)
-                Console.WriteLine(item);
-            Console.WriteLine(PrintQ.Count);
+            //foreach(var item in PrintQ)
+            //    Console.WriteLine(item);
+            //Console.WriteLine(PrintQ.Count);
+
+            Console.WriteLine(PrintQ.Peek());
 
 
             #endregion
